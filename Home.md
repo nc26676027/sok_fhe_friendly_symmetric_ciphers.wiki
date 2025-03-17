@@ -5,8 +5,7 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 <!-- Wiki version:-->
 ![Table of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/Throughput_latency_benchmark.png)
 
-![Figure of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_z2.pdf)
-![](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_fp.pdf)
+![Figure of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/benchmark_latency_throughput.png)
 
 ## Compilers
 <!-- README version: ![Table of FHE compilers](docs/tableII.png) -->
