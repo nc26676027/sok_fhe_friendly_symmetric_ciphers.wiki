@@ -1,4 +1,4 @@
-This repository accompanies our paper [SoK: Fully Homomorphic Encryption Tools & Compilers](https://arxiv.org/abs/2101.07078) and provides additional notes and remarks on the investigated tools.
+This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and Transciphering](https://arxiv.org/abs/2101.07078) and provides additional notes and remarks on the investigated tools.
 # Tools Considered
 ## Libraries 
 <!-- README version: ![Table of FHE libraries](docs/tableI.png) -->
@@ -15,16 +15,8 @@ This repository accompanies our paper [SoK: Fully Homomorphic Encryption Tools &
 | Library   | Code | Docs| License |
 |-----------|------|----|-----|
 | concrete  | [GitHub](https://github.com/zama-ai/concrete)               | https://concrete.zama.ai/                                                                                      | AGPL-3.0     |
-| FHEW      | [GitHub](https://github.com/lducas/FHEW )                   | --                                                                                                             | GPL-2.0+     |
-| FV-NFLlib | [GitHub](https://github.com/CryptoExperts/FV-NFLlib)        | --                                                                                                             | GPL-3.0      |
-| HEAAN     | [GitHub](https://github.com/snucrypto/HEAAN)                | --                                                                                                             | CC-BY-NC 3.0 |
-| HElib     | [GitHub](https://github.com/homenc/HElib/)                  | https://homenc.github.io/HElib/                                                                                | Apache-2.0   |
 | lattigo   | [GitHub](https://github.com/ldsec/lattigo)                  | --                                                                                                             | Apache-2.0   |
-| PALISADE  | [Gitlab](https://gitlab.com/palisade/palisade-development ) | https://palisade-crypto.org/documentation/                                                                     | BSD 2-clause |
-| SEAL      | [GitHub](https://github.com/microsoft/SEAL)                 | [Manual for older version](https://www.microsoft.com/en-us/research/uploads/prod/2017/11/sealmanual-2-3-1.pdf) | MIT          |
 | TFHE      | [GitHub](https://github.com/tfhe/tfhe)                      | https://tfhe.github.io/tfhe/                                                                                   | Apache-2.0   |
-| cuFHE     | [GitHub](https://github.com/vernamlab/cuFHE)                | --                                                                                                             | MIT          |
-| nuFHE     | [GitHub](https://github.com/nucypher/nufhe)                 | https://nufhe.readthedocs.io/en/latest/                                                                        | GPL-3.0      |
 
 ## Compilers
 
