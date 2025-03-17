@@ -3,14 +3,16 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 ## Libraries 
 <!-- README version: ![Table of FHE libraries](docs/tableI.png) -->
 <!-- Wiki version:-->
-![Table of FHE libraries](https://github.com/MarbleHE/SoK/raw/master/docs/tableI.png)(https://github.com/MarbleHE/SoK/raw/master/docs/tableI.png)
+![Table of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/Throughput_latency_benchmark.png)
+![Figure of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_z2.pdf)(https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_fp.pdf)
+
 ## Compilers
 <!-- README version: ![Table of FHE compilers](docs/tableII.png) -->
 <!-- Wiki version:-->
 ![Table of FHE compilers](https://github.com/MarbleHE/SoK/raw/master/docs/tableII.png)
 
-# Tools
 
+# Tools
 ## Libraries
 | Library   | Code | Docs| License |
 |-----------|------|----|-----|
@@ -18,8 +20,10 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 | lattigo   | [GitHub](https://github.com/ldsec/lattigo)                  | --                                                                                                             | Apache-2.0   |
 | TFHE      | [GitHub](https://github.com/tfhe/tfhe)                      | https://tfhe.github.io/tfhe/                                                                                   | Apache-2.0   |
 
-## Compilers
 
+
+
+## Compilers
 
 | Tool/Technique                                                                                                                   | Code                                                        | License    |
 | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- | ---------- |
