@@ -1,10 +1,12 @@
 This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and Transciphering](https://arxiv.org/abs/2101.07078) and provides additional notes and remarks on the investigated tools.
 # Tools Considered
-## Libraries 
+## Benchmarks 
 <!-- README version: ![Table of FHE libraries](docs/tableI.png) -->
 <!-- Wiki version:-->
 ![Table of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/Throughput_latency_benchmark.png)
-![Figure of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_z2.pdf)(https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_fp.pdf)
+
+![Figure of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_z2.pdf)
+![](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/latency_thrp_fp.pdf)
 
 ## Compilers
 <!-- README version: ![Table of FHE compilers](docs/tableII.png) -->
