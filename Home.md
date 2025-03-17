@@ -3,7 +3,7 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 ## Libraries 
 <!-- README version: ![Table of FHE libraries](docs/tableI.png) -->
 <!-- Wiki version:-->
-![Table of FHE libraries](https://github.com/MarbleHE/SoK/raw/master/docs/tableI.png)
+![Table of FHE libraries](https://github.com/MarbleHE/SoK/raw/master/docs/tableI.png)(https://github.com/MarbleHE/SoK/raw/master/docs/tableI.png)
 ## Compilers
 <!-- README version: ![Table of FHE compilers](docs/tableII.png) -->
 <!-- Wiki version:-->
