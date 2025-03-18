@@ -11,7 +11,7 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 
 | Transciphering Method | Message Format | FHE-friendly Z<sub>2</sub> Ciphers | AES  | F<sub>p</sub> Ciphers |
 |-----------------------|----------------|------------------------------------|------|-----------------------|
-| CGGI-based            | Binary         | ●                                  | ○    | ◐                     |
+| CGGI-based            | Binary         | ●                                  | ◐   |     ○                  |
 | RtF                   | Numeric        | ○                                  | ○    | ●                     |
 | BtR                   | Binary         | ○                                  | ●    | ○                     |
 
