@@ -16,9 +16,7 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 | BtR                   | Binary         | ⚪                                  | ⬤                         | ⚪                       |
 
 ### Legend
-- (○), (◔), and (⬤) denote the compatibility level of the ciphers for each transciphering method, ranging from least compatible to compatible (○ < ◔ < ▵).
-
-This format should be easily readable in most Markdown viewers and can be directly included in a webpage or a README file.
+- `⚪`, `◐`, and `⚫` denote the compatibility level of the ciphers for each transciphering method, ranging from least compatible to compatible (`⚪`< `◐` < `⚫` ).
 
 
 
