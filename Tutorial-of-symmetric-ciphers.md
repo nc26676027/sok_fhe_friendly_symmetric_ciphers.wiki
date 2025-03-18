@@ -3,7 +3,7 @@
 
 ---
 
-### # Stream Ciphers  
+###  Stream Ciphers  
 #### ## Kreyvium  
 **Designers**: Jovan Dj. Golić and Enes Pasalic  
 **Year**: 2004  
