@@ -9,14 +9,14 @@ This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and T
 
 ## Overview of Transciphering Compatibility
 
-| Transciphering Method | Message Format | FHE-friendly Z<sub>2</sub> Ciphers | AES | F<sub>p</sub> Ciphers |
-|-----------------------|----------------|------------------------------------|-----|-----------------------|
-| CGGI-based            | Binary         | ⬤                                  | ⚪                         | ⚫                       |
-| RtF                   | Numeric        | ⚪                                  | ⚪                         | ⬤                       |
-| BtR                   | Binary         | ⚪                                  | ⬤                         | ⚪                       |
+| Transciphering Method | Message Format | FHE-friendly Z<sub>2</sub> Ciphers | AES  | F<sub>p</sub> Ciphers |
+|-----------------------|----------------|------------------------------------|------|-----------------------|
+| CGGI-based            | Binary         | ●                                  | ○    | ◐                     |
+| RtF                   | Numeric        | ○                                  | ○    | ●                     |
+| BtR                   | Binary         | ○                                  | ●    | ○                     |
 
 ### Legend
-- `⚪`, `◐`, and `⚫` denote the compatibility level of the ciphers for each transciphering method, ranging from least compatible to compatible (`⚪`< `◐` < `⚫` ).
+- `○`, `◐`, and `●` denote the compatibility level of the ciphers for each transciphering method, ranging from least compatible to compatible (`○`< `◐` < `●` ).
 
 
 
