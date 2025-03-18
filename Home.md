@@ -1,16 +1,44 @@
 This repository accompanies our paper [SoK: FHE-Friendly Symmetric Ciphers and Transciphering](https://arxiv.org/abs/2101.07078) and provides additional notes and remarks on the investigated tools.
-# Tools Considered
-## Benchmarks 
+
+
+
+
+# Transcipher compatibility 
+![Transcipher framework](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/HHE.jpg)
+
+
+## Overview of Transciphering Compatibility
+
+| Transciphering Method | Message Format | FHE-friendly Z<sub>2</sub> Ciphers | AES | F<sub>p</sub> Ciphers |
+|-----------------------|----------------|------------------------------------|-----|-----------------------|
+| CGGI-based            | Binary         | ⬤                                  | ⚪                         | ⚫                       |
+| RtF                   | Numeric        | ⚪                                  | ⚪                         | ⬤                       |
+| BtR                   | Binary         | ⚪                                  | ⬤                         | ⚪                       |
+
+### Legend
+- (○), (◔), and (⬤) denote the compatibility level of the ciphers for each transciphering method, ranging from least compatible to compatible (○ < ◔ < ▵).
+
+This format should be easily readable in most Markdown viewers and can be directly included in a webpage or a README file.
+
+
+
+# Performance tutorials
+
+
+## Transcipher benchmarks 
 <!-- README version: ![Table of FHE libraries](docs/tableI.png) -->
 <!-- Wiki version:-->
 ![Table of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/Throughput_latency_benchmark.png)
 
 ![Figure of throughput and latency benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/benchmark_latency_throughput.png)
 
-## Compilers
+## Application benchmarks
 <!-- README version: ![Table of FHE compilers](docs/tableII.png) -->
 <!-- Wiki version:-->
-![Table of FHE compilers](https://github.com/MarbleHE/SoK/raw/master/docs/tableII.png)
+![Table of end-to-end application comparison](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/Application_benchmark.png)
+
+## Client side efficiency
+![Table of client side benchmark](https://github.com/nc26676027/sok_fhe_friendly_symmetric_ciphers/blob/main/figure/Client_side_comparison.png)
 
 
 # Tools
